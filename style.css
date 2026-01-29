@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    /* 深红到黑色的渐变，营造高级金融质感 */
+    background: radial-gradient(circle, #660000 0%, #000000 100%);
+    color: #fff;
+    font-family: "Microsoft YaHei", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 350px;
+    background: rgba(20, 20, 20, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    /* 金色边框 */
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+}
+
+.header-box h1 {
+    color: #ffd700; /* 纯金色 */
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.contact-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.icon-group {
+    display: flex;
+    justify-content: space-around;
+}
+
+.contact-card {
+    text-decoration: none;
+    color: #fff;
+}
+
+.contact-card img {
+    width: 65px;
+    height: 65px;
+    transition: 0.3s;
+}
+
+.contact-card:hover img {
+    transform: scale(1.1); /* 鼠标悬停放大图标 */
+}
+
+.contact-card span {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ccc;
+}
+/* 货币展示区域润色 */
+.currency-section {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.currency-title {
+    color: #ffd700;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.currency-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 核心：平分成4列，每行4个 */
+    gap: 15px 10px;
+}
+
+.currency-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 针对实拍照片的特殊美化 */
+.currency-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;   /* 核心：防止照片被拉伸 */
+    border-radius: 50%;  /* 变成圆形，更显专业 */
+    border: 2px solid #d4af37; /* 金色边框 */
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.currency-item span {
+    font-size: 11px;
+    color: #ccc;
+    margin-top: 8px;
+}
